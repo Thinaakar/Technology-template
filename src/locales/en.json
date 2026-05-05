@@ -1,0 +1,254 @@
+{
+  "nav": {
+    "logo": "Nexus",
+    "version": "v3.0",
+    "features": "Features",
+    "compare": "Compare",
+    "pricing": "Pricing",
+    "docs": "Docs",
+    "download": "Get Started Free",
+    "language": "Language"
+  },
+  "hero": {
+    "status": "Nexus v3.0 · Available now",
+    "title": "Unified Operations",
+    "titleHighlight": "for Purpose-Driven Teams.",
+    "subtitle": "Donors. Volunteers. Grants. One centralized hub instead of scattered tools. Board-ready reports in seconds.",
+    "downloadBtn": "Start Free Trial",
+    "compareBtn": "Compare Solutions",
+    "caption": "Real-time data · Auto-refresh every 30s · Click tabs to explore",
+    "scroll": "Scroll"
+  },
+  "tabs": {
+    "donors": "Donors",
+    "volunteers": "Volunteers",
+    "grants": "Grants",
+    "live": "LIVE"
+  },
+  "donors": {
+    "campaign": "Annual Campaign",
+    "goal": "$219,400 / $300K",
+    "progress": "73% to goal",
+    "vsLastYear": "▲ 18% vs last year",
+    "headers": {
+      "donor": "Donor",
+      "amount": "Amount",
+      "date": "Date",
+      "status": "Status"
+    },
+    "status": {
+      "recurring": "Recurring",
+      "new": "New",
+      "lapsed": "Lapsed"
+    },
+    "stats": {
+      "avgGift": "Avg Gift",
+      "retention": "Retention",
+      "pipeline": "Pipeline"
+    },
+    "statValues": {
+      "avgGift": "$1,847",
+      "retention": "84%",
+      "pipeline": "42 leads"
+    }
+  },
+  "volunteers": {
+    "stats": {
+      "active": "Active Vols",
+      "hours": "Hours Logged",
+      "shifts": "Open Shifts"
+    },
+    "statValues": {
+      "active": "247",
+      "hours": "1,840",
+      "shifts": "9"
+    },
+    "deltas": {
+      "active": "+12 this week",
+      "hours": "Feb total",
+      "shifts": "3 urgent"
+    },
+    "shifts": {
+      "morning": "Morning Sort",
+      "afternoon": "Afternoon Pack",
+      "evening": "Evening Drive",
+      "weekend": "Weekend Event"
+    },
+    "days": {
+      "mon": "Mon",
+      "tue": "Tue",
+      "wed": "Wed",
+      "thu": "Thu",
+      "fri": "Fri",
+      "sat": "Sat",
+      "sun": "Sun"
+    },
+    "legend": {
+      "covered": "Covered",
+      "partial": "Partial",
+      "open": "Open"
+    }
+  },
+  "grants": {
+    "title": "Grant Deadline Timeline — Q1/Q2 2026",
+    "active": "4 active",
+    "status": {
+      "dueSoon": "Due Soon",
+      "onTrack": "On Track",
+      "urgent": "Urgent"
+    },
+    "due": "Due",
+    "daysLeft": "days left",
+    "complete": "% complete"
+  },
+  "graveyard": {
+    "label": "Before Nexus",
+    "title": "The Fragmented",
+    "titleHighlight": "Workspace.",
+    "subtitle": "Multiple tools. Scattered data. No single source of truth. At deadline time, this is what inefficiency looks like.",
+    "conflict": "Version Conflict Detected",
+    "filename": "master_list_FINAL_v4_REAL_USE_THIS.xlsx",
+    "modified": "Last modified by 3 people simultaneously · 11:47 PM",
+    "painPoints": [
+      {
+        "icon": "⚠",
+        "title": "Data in 6 places",
+        "description": "No one knows which system is current. Duplicate efforts and confusion across the team."
+      },
+      {
+        "icon": "⏱",
+        "title": "Missed deadlines",
+        "description": "Critical opportunities lost because information was buried in tools no one checks."
+      },
+      {
+        "icon": "📋",
+        "title": "Reports take 4 hours",
+        "description": "Manual data compilation, formatting, and verification. Then someone finds an error at the last minute."
+      }
+    ]
+  },
+  "comparison": {
+    "label": "Side-by-Side Comparison",
+    "title": "Your Challenges.",
+    "titleHighlight": "Our Solution.",
+    "subtitle": "Each row represents a problem your organization faces this week. The Nexus column is the last time you deal with it.",
+    "problem": "The Problem",
+    "nexus": "Nexus",
+    "recommended": "Recommended",
+    "bloomerang": "Bloomerang",
+    "salesforce": "Salesforce NPSP",
+    "spreadsheets": "Spreadsheets",
+    "pricing": {
+      "bloomerang": "$125/mo",
+      "salesforce": "$18K setup",
+      "spreadsheets": "Your sanity",
+      "nexus": "Free to download.",
+      "noCard": "No credit card."
+    },
+    "rows": [
+      {
+        "painPoint": "Manual data entry from 6 different systems",
+        "nexus": "Auto-synced CRM with dedup detection",
+        "bloomerang": "Basic CRM, manual import only",
+        "salesforce": "Requires $18K NPSP implementation",
+        "spreadsheets": "You are the database",
+        "nexusDetail": "Tracks history, alerts, and next actions automatically."
+      },
+      {
+        "painPoint": "Double-booked volunteers, no-shows, uncovered shifts",
+        "nexus": "Live shift calendar with confirmation & alerts",
+        "bloomerang": "No volunteer scheduling",
+        "salesforce": "Volunteers for SF — separate license",
+        "spreadsheets": "Color-coded chaos",
+        "nexusDetail": "Volunteers confirm via text. Unfilled shifts auto-escalate."
+      },
+      {
+        "painPoint": "Missed grant deadlines buried in email threads",
+        "nexus": "Grant timeline with deadline alerts + document vault",
+        "bloomerang": "Basic grant tracking only",
+        "salesforce": "NPSP grants module, complex setup",
+        "spreadsheets": "Calendar reminders you snooze",
+        "nexusDetail": "Every grant has a checklist, contact log, and status in one card."
+      },
+      {
+        "painPoint": "Campaign with no real-time progress visibility",
+        "nexus": "Live progress tracking, segment breakdowns, daily velocity",
+        "bloomerang": "Basic campaign reports",
+        "salesforce": "Dashboards require admin setup",
+        "spreadsheets": "Formula and prayer",
+        "nexusDetail": "See which segments are lagging and who to contact today."
+      },
+      {
+        "painPoint": "Impact report takes 4 hours before every meeting",
+        "nexus": "One-click PDF report — generated in 90 seconds",
+        "bloomerang": "Report templates, slow export",
+        "salesforce": "Tableau or Einstein required",
+        "spreadsheets": "Copy, paste, regret",
+        "nexusDetail": "Your branding, your metrics, your narrative. Ready to send."
+      },
+      {
+        "painPoint": "No audit trail — who changed what, when",
+        "nexus": "Full activity log with user-level change history",
+        "bloomerang": "Limited audit log",
+        "salesforce": "Full audit, enterprise tier only",
+        "spreadsheets": "Last modified: unknown",
+        "nexusDetail": "Every edit is timestamped and attributed. Audit ready."
+      },
+      {
+        "painPoint": "Onboarding new staff takes 2 weeks",
+        "nexus": "Role-based onboarding — new staff operational in 2 hours",
+        "bloomerang": "Training videos, slow ramp",
+        "salesforce": "40+ hours certification",
+        "spreadsheets": "Good luck",
+        "nexusDetail": "Contextual guidance and templates for every workflow."
+      },
+      {
+        "painPoint": "Meeting panic — scrambling for numbers at the last minute",
+        "nexus": "Unified dashboard: every metric live, every trend visible",
+        "bloomerang": "Static reports only",
+        "salesforce": "Real-time, but expensive",
+        "spreadsheets": "Recalculate and hope",
+        "nexusDetail": "Walk into every meeting knowing exactly where you stand."
+      }
+    ]
+  },
+  "cta": {
+    "label": "Everything in One Place",
+    "title": "Stop Managing",
+    "titleHighlight": "Fragmentation.",
+    "subtitle": "Nexus gives your team a single source of truth for every donor, volunteer, and grant — so your next meeting starts with confidence.",
+    "downloadBtn": "Start Free Trial",
+    "emailPlaceholder": "your@organization.org",
+    "demoBtn": "See Demo First →",
+    "freeForever": "Free forever for orgs under $500K revenue · No credit card · SOC 2 compliant",
+    "success": {
+      "title": "Demo link sent to",
+      "subtitle": "Check your inbox — your workspace is ready."
+    },
+    "stats": {
+      "organizations": "Organizations active",
+      "tracked": "Donations tracked",
+      "hours": "Volunteer hours logged",
+      "uptime": "Uptime SLA"
+    },
+    "statValues": {
+      "organizations": "2,400+",
+      "tracked": "$840M+",
+      "hours": "1.2M+",
+      "uptime": "99.7%"
+    }
+  },
+  "stickyCta": {
+    "message": "2,400+ organizations already running on Nexus",
+    "demoBtn": "See Demo First →",
+    "downloadBtn": "Start Free Trial"
+  },
+  "footer": {
+    "links": ["Features", "Compare", "Privacy", "Terms", "Docs"],
+    "copyright": "© 2026 Nexus Systems, Inc."
+  },
+  "metadata": {
+    "title": "Nexus — Unified Operations Platform",
+    "description": "Nexus provides purpose-driven organizations with a centralized hub to track donors, volunteers, and grants — board-ready reports in seconds."
+  }
+}

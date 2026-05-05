@@ -1,0 +1,254 @@
+{
+  "nav": {
+    "logo": "Nexus",
+    "version": "v3.0",
+    "features": "機能",
+    "compare": "比較",
+    "pricing": "料金",
+    "docs": "ドキュメント",
+    "download": "無料で始める",
+    "language": "言語"
+  },
+  "hero": {
+    "status": "Nexus v3.0 · 現在利用可能",
+    "title": "統合運用",
+    "titleHighlight": "ミッション駆動型チームのために。",
+    "subtitle": "寄付者、ボランティア、助成金。散在するツールではなく、一元化されたハブで。数秒でボード向けレポートを作成。",
+    "downloadBtn": "無料トライアルを開始",
+    "compareBtn": "ソリューションを比較",
+    "caption": "リアルタイムデータ · 30秒ごとに自動更新 · タブをクリックして探索",
+    "scroll": "スクロール"
+  },
+  "tabs": {
+    "donors": "寄付者",
+    "volunteers": "ボランティア",
+    "grants": "助成金",
+    "live": "ライブ"
+  },
+  "donors": {
+    "campaign": "年次キャンペーン",
+    "goal": "$219,400 / $300K",
+    "progress": "目標達成率73%",
+    "vsLastYear": "▲ 前年比18%増",
+    "headers": {
+      "donor": "寄付者",
+      "amount": "金額",
+      "date": "日付",
+      "status": "ステータス"
+    },
+    "status": {
+      "recurring": "継続",
+      "new": "新規",
+      "lapsed": "休止"
+    },
+    "stats": {
+      "avgGift": "平均寄付額",
+      "retention": "継続率",
+      "pipeline": "パイプライン"
+    },
+    "statValues": {
+      "avgGift": "$1,847",
+      "retention": "84%",
+      "pipeline": "42件のリード"
+    }
+  },
+  "volunteers": {
+    "stats": {
+      "active": "アクティブ",
+      "hours": "記録時間",
+      "shifts": "空きシフト"
+    },
+    "statValues": {
+      "active": "247人",
+      "hours": "1,840時間",
+      "shifts": "9シフト"
+    },
+    "deltas": {
+      "active": "今週+12人",
+      "hours": "2月合計",
+      "shifts": "3件緊急"
+    },
+    "shifts": {
+      "morning": "朝の仕分け",
+      "afternoon": "午後の梱包",
+      "evening": "夜の配達",
+      "weekend": "週末イベント"
+    },
+    "days": {
+      "mon": "月",
+      "tue": "火",
+      "wed": "水",
+      "thu": "木",
+      "fri": "金",
+      "sat": "土",
+      "sun": "日"
+    },
+    "legend": {
+      "covered": "確保",
+      "partial": "一部",
+      "open": "空き"
+    }
+  },
+  "grants": {
+    "title": "助成金締切タイムライン — 2026年度Q1/Q2",
+    "active": "4件進行中",
+    "status": {
+      "dueSoon": "間もなく締切",
+      "onTrack": "順調",
+      "urgent": "緊急"
+    },
+    "due": "締切",
+    "daysLeft": "日残り",
+    "complete": "%完了"
+  },
+  "graveyard": {
+    "label": "Nexus導入前",
+    "title": "断片化された",
+    "titleHighlight": "ワークスペース。",
+    "subtitle": "複数のツール、散在するデータ、単一の情報源なし。締め切り時に、これが非効率の姿。",
+    "conflict": "バージョン競合を検出",
+    "filename": "master_list_FINAL_v4_REAL_USE_THIS.xlsx",
+    "modified": "3人同時に最終更新 · 午後11時47分",
+    "painPoints": [
+      {
+        "icon": "⚠",
+        "title": "データが6箇所に分散",
+        "description": "どのシステムが最新かわからない。重複作業とチーム全体の混乱。"
+      },
+      {
+        "icon": "⏱",
+        "title": "締め切りを逃す",
+        "description": "誰もチェックしないツールに情報が埋もれているため、重要な機会を逃す。"
+      },
+      {
+        "icon": "📋",
+        "title": "レポート作成に4時間",
+        "description": "手動でのデータ収集、フォーマット、検証。そして最後に誰かがエラーを見つける。"
+      }
+    ]
+  },
+  "comparison": {
+    "label": "並列比較",
+    "title": "皆さんの課題。",
+    "titleHighlight": "私たちの解決策。",
+    "subtitle": "各行は組織が今週直面している問題を表しています。Nexus列で最後に対処します。",
+    "problem": "課題",
+    "nexus": "Nexus",
+    "recommended": "推奨",
+    "bloomerang": "Bloomerang",
+    "salesforce": "Salesforce NPSP",
+    "spreadsheets": "スプレッドシート",
+    "pricing": {
+      "bloomerang": "$125/月",
+      "salesforce": "$18Kセットアップ",
+      "spreadsheets": "皆さんの精神",
+      "nexus": "無料ダウンロード",
+      "noCard": "クレジットカード不要"
+    },
+    "rows": [
+      {
+        "painPoint": "6つの異なるシステムからの手動データ入力",
+        "nexus": "重複排除検出付き自動同期CRM",
+        "bloomerang": "基本CRM、手動インポートのみ",
+        "salesforce": "$18KのNPSP実装が必要",
+        "spreadsheets": "皆さんがデータベース",
+        "nexusDetail": "履歴、アラート、次のアクションを自動追跡。"
+      },
+      {
+        "painPoint": "ボランティアの重複予約、欠席、未確保シフト",
+        "nexus": "確認・アラート付きライブシフトカレンダー",
+        "bloomerang": "ボランティアスケジューリングなし",
+        "salesforce": "Volunteers for SF — 別ライセンス",
+        "spreadsheets": "色分けされた混沌",
+        "nexusDetail": "ボランティアはSMSで確認。未確保シフトは自動エスカレーション。"
+      },
+      {
+        "painPoint": "メールスレッドに埋もれた助成金締め切り",
+        "nexus": "締め切りアラート+ドキュメント保管庫付き助成金タイムライン",
+        "bloomerang": "基本助成金追跡のみ",
+        "salesforce": "NPSP助成金モジュール、複雑な設定",
+        "spreadsheets": "スヌーズするカレンダーリマインダー",
+        "nexusDetail": "各助成金にチェックリスト、連絡ログ、ステータスを1枚のカードで。"
+      },
+      {
+        "painPoint": "リアルタイム進捗が見えないキャンペーン",
+        "nexus": "ライブ進捗追跡、セグメント内訳、日次速度",
+        "bloomerang": "基本キャンペーンレポート",
+        "salesforce": "ダッシュボードは管理者設定が必要",
+        "spreadsheets": "数式と祈り",
+        "nexusDetail": "遅れているセグメントと今日連絡すべき相手を把握。"
+      },
+      {
+        "painPoint": "会議前にインパクトレポート作成に4時間",
+        "nexus": "ワンクリックPDFレポート — 90秒で生成",
+        "bloomerang": "レポートテンプレート、エクスポートが遅い",
+        "salesforce": "TableauまたはEinsteinが必要",
+        "spreadsheets": "コピーペースト、後悔",
+        "nexusDetail": "皆さんのブランディング、指標、ストーリー。送信準備完了。"
+      },
+      {
+        "painPoint": "監査証跡なし — 誰が何をいつ変更したか不明",
+        "nexus": "ユーザーレベル変更履歴付き完全アクティビティログ",
+        "bloomerang": "限定的な監査ログ",
+        "salesforce": "完全監査、エンタープライズ階層のみ",
+        "spreadsheets": "最終更新：不明",
+        "nexusDetail": "すべての編集にタイムスタンプと帰属。監査対応。"
+      },
+      {
+        "painPoint": "新規スタッフのオンボーディングに2週間",
+        "nexus": "ロールベースオンボーディング — 新規スタッフは2時間で稼働",
+        "bloomerang": "トレーニング動画、緩やかな立ち上がり",
+        "salesforce": "40時間以上の認定",
+        "spreadsheets": "幸運を祈る",
+        "nexusDetail": "すべてのワークフローに文脈ガイダンスとテンプレート。"
+      },
+      {
+        "painPoint": "会議パニック — 直前に数字を探し回る",
+        "nexus": "統合ダッシュボード：すべての指標をライブで、すべての傾向を可視化",
+        "bloomerang": "静的レポートのみ",
+        "salesforce": "リアルタイムだが高価",
+        "spreadsheets": "再計算して祈る",
+        "nexusDetail": "すべての会議で現状を正確に把握して参加。"
+      }
+    ]
+  },
+  "cta": {
+    "label": "すべてを一箇所に",
+    "title": "断片化を",
+    "titleHighlight": "やめよう。",
+    "subtitle": "Nexusはすべての寄付者、ボランティア、助成金の単一情報源を提供 — 次の会議は自信を持って始められる。",
+    "downloadBtn": "無料トライアルを開始",
+    "emailPlaceholder": "your@organization.org",
+    "demoBtn": "デモを見る →",
+    "freeForever": "年間収益50万ドル未満の組織は永続無料 · クレジットカード不要 · SOC 2準拠",
+    "success": {
+      "title": "デモリンクを送信先",
+      "subtitle": "受信トレイを確認 — ワークスペースの準備ができました。"
+    },
+    "stats": {
+      "organizations": "アクティブ組織数",
+      "tracked": "追跡寄付額",
+      "hours": "記録ボランティア時間",
+      "uptime": "稼働率SLA"
+    },
+    "statValues": {
+      "organizations": "2,400+",
+      "tracked": "$840M+",
+      "hours": "120万時間+",
+      "uptime": "99.7%"
+    }
+  },
+  "stickyCta": {
+    "message": "2,400以上の組織が既にNexusで運用中",
+    "demoBtn": "デモを見る →",
+    "downloadBtn": "無料トライアルを開始"
+  },
+  "footer": {
+    "links": ["機能", "比較", "プライバシー", "利用規約", "ドキュメント"],
+    "copyright": "© 2026 Nexus Systems, Inc."
+  },
+  "metadata": {
+    "title": "Nexus — 統合運用プラットフォーム",
+    "description": "Nexusはミッション駆動型組織に寄付者、ボランティア、助成金を追跡する一元化ハブを提供 — 数秒でボード向けレポートを作成。"
+  }
+}
